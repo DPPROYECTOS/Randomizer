@@ -1,0 +1,5 @@
+{
+  "name": "Warehouse Tour Randomizer",
+  "description": "An application to randomly assign personnel (supervisors, managers, coordinators) to different warehouse areas for daily tours.",
+  "requestFramePermissions": []
+}
